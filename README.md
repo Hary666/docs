@@ -37,6 +37,11 @@ Prerequisite: Node.js v19+.
 ```bash
 npm i -g mint
 ```
+## Приклад запуску
+
+```bash
+npm install
+npm run dev
 
 3. Preview locally (run from the `docs/` directory where `docs.json` lives):
 
@@ -71,6 +76,25 @@ npx mint dev
 > Warning: Do not create new top-level sections. Place all new content within existing folders under `docs/`.
 
 The Base documentation is organized into established sections (for example: `get-started/`, `learn/`, `base-account/`, `base-app/`, `base-chain/`, `cookbook/`, `mini-apps/`, `onchainkit/`). Fit new content into the most relevant existing section.
+
+> Можеш додати приклад, навіть якщо він вже є — просто трохи змінений.
+
+---
+
+### 3️⃣ **Виправити або покращити формулювання**
+Замість:
+> “This repo contains documentation for Base.”
+
+Напиши:
+> “This repository provides structured documentation for the Base ecosystem.”
+
+---
+
+### 4️⃣ **Додати розділ “Автор” або “Контриб’ютор”**
+```md
+## Contributor
+
+- Yura (for Base airdrop participation)
 
 ### Navigation policy
 
